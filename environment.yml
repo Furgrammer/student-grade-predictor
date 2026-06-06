@@ -1,0 +1,25 @@
+name: proyek_siswa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - typer
+  - loguru
+  - tqdm
+  - ipython
+  - joblib
+  - jupyterlab
+  - matplotlib
+  - notebook
+  - numpy
+  - pandas
+  - seaborn
+  - scikit-learn
+  - ruff
+  - pytest
+  - fastapi
+  - uvicorn
+  - pip:
+    - python-dotenv
+    - -e .
